@@ -1,8 +1,8 @@
-# Alte Unterseiten der frueheren Baukasten-Seite auf die neue Startseite
-/uber-uns     /   301
-/kontakt-1    /   301
-/kontakt      /   301
-/leistungen   /   301
-/impressum    /   301
-/datenschutz  /   301
+# Alte Unterseiten der frueheren Baukasten-Seite
+/uber-uns     /                    301
+/kontakt-1    /#kontakt            301
+/kontakt      /#kontakt            301
+/leistungen   /#leistungen         301
+/impressum    /impressum.html      301
+/datenschutz  /datenschutz.html    301
 https://www.raumxpert.de/*  https://raumxpert.de/:splat  301!
